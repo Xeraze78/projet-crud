@@ -1,7 +1,6 @@
-export interface Coordonnées{
-  id : number;
-  latitude : string;
-  longitude : string;
-  terrainId : number;
+export interface Coordonnees {
+  id?: number;
+  latitude: number;
+  longitude: number;
+  terrainId?: number;
 }
-
