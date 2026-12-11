@@ -8,7 +8,7 @@ import { Terrain } from '../models/terrain.model';
 })
 export class TerrainService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = '/api/terrains';
+  private readonly apiUrl = '/api/terrain';
 
   getAll(): Observable<Terrain[]> {
     return this.http.get<Terrain[]>(this.apiUrl);

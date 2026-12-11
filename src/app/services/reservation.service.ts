@@ -8,7 +8,7 @@ import { Reservation } from '../models/reservation.model';
 })
 export class ReservationService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = '/api/reservations';
+  private readonly apiUrl = '/api/reservation';
 
   getAll(): Observable<Reservation[]> {
     return this.http.get<Reservation[]>(this.apiUrl);

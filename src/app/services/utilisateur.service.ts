@@ -8,7 +8,7 @@ import { Utilisateur } from '../models/utilisateur.model';
 })
 export class UtilisateurService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = '/api/utilisateurs';
+  private readonly apiUrl = '/api/utilisateur';
 
   getAll(): Observable<Utilisateur[]> {
     return this.http.get<Utilisateur[]>(this.apiUrl);
