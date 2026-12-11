@@ -1,7 +1,7 @@
 export interface Terrain{
-  id : number;
+  id? : number;
   quantite : number;
   nom : string;
-  description : string;
+  description? : string;
 }
 
