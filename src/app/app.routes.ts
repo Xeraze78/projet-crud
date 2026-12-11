@@ -6,7 +6,7 @@ import { Reservations } from './components/reservations/reservations';
 export const routes: Routes = [
   { path: '', redirectTo: 'terrains', pathMatch: 'full' },
   { path: 'terrains', component: TerrainsList },
-  { path: 'terrains/ajouter', component: TerrainsForm },
+  { path: 'terrains/nouveau', component: TerrainsForm },
   { path: 'terrains/modifier/:id', component: TerrainsForm },
   { path: 'reservations', component: Reservations },
 ];
